@@ -1,7 +1,3 @@
-/*
- * Drone Collision Detection - Finally figured out why they kept crashing
- * Fixed with closest pair algorithm after the "Great Pile-up of 2023"
- */
 
 #include <stdio.h>
 #include <stdlib.h>
